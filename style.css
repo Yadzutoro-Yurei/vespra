@@ -31,7 +31,17 @@ nav a:after,.finder:after,nav button:after{content:'';position:absolute;bottom:8
 #home{height:100vh;height:100svh;min-height:620px;max-height:76vw;position:relative;isolation:isolate;color:var(--iv);background:var(--tone);overflow:hidden;transition:background-color .65s;touch-action:pan-y pinch-zoom}
 .scene,.frame,.scene:after,.dust{position:absolute;inset:0;pointer-events:none}
 .scene{z-index:-2}
-.frame{opacity:0;transition:opacity .92s ease}
+.frame{opacity:0}
+.frame.behind{opacity:1}
+.scene .frame.slice{animation:slash 1.05s var(--e) both}
+.scene .frame.curtain{animation:part 1.05s var(--e) both}
+@keyframes slash{from{clip-path:polygon(-30% 0,-1% 0,-30% 100%,-30% 100%)}to{clip-path:polygon(-30% 0,131% 0,101% 100%,-30% 100%)}}
+@keyframes part{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
+#autoplay{width:44px;height:44px;display:grid;place-items:center}
+#autoplay svg{width:17px;stroke-width:2}
+.glass{position:absolute;top:50%;left:0;width:100%;aspect-ratio:1;transform:translateY(-50%)}
+.glass canvas{position:absolute;inset:0;width:100%;height:100%}
+.montage .sample .glass{width:107%;left:-3.5%}
 .frame.on{opacity:1;z-index:1}
 .scene .frame.refract{animation:iris 1.05s var(--e) both}
 @keyframes iris{from{clip-path:ellipse(0% 0% at 70% 50%)}to{clip-path:ellipse(102% 132% at 70% 50%)}}
@@ -205,5 +215,5 @@ footer div+div{margin-top:30px}
 @supports (height:1cqh){
 .scene{container-type:size}
 .frame img{object-position:clamp(100%,calc(50% - 39.5cqh),0%) 50%}
-.frame:not(:first-child) img{object-position:clamp(100%,calc(50% - 40.3cqh),0%) 50%}
+.frame:not(:first-child) img{object-position:clamp(100%,calc(50% - 39.5cqh),0%) 50%}
 }}

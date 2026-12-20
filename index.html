@@ -11,12 +11,12 @@
 <meta property="og:image" content="https://yadzutoro-yurei.github.io/vespra/cover.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="icon" href="v.svg">
-<link rel="preload" as="image" href="scene0.webp" fetchpriority="high">
+<link rel="preload" as="image" href="scene0.webp?v=2" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff" href="c0.woff" crossorigin>
 <link rel="preload" as="font" type="font/woff" href="c1.woff" crossorigin>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="shop.css">
-<script defer src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="shop.css?v=2">
+<script defer src="app.js?v=2"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -33,14 +33,14 @@
 <main>
 <section id="home" aria-label="Витрина ароматов">
 <div class="scene" aria-hidden="true">
-<div class="frame on"><img src="scene0.webp" alt="" fetchpriority="high"></div>
-<div class="frame"><img src="scene1.webp" alt="" fetchpriority="low"></div>
-<div class="frame"><img src="scene2.webp" alt="" fetchpriority="low"></div>
+<div class="frame on"><img src="scene0.webp?v=2" alt="" fetchpriority="high"></div>
+<div class="frame"><img src="scene1.webp?v=2" alt="" fetchpriority="low"></div>
+<div class="frame"><img src="scene2.webp?v=2" alt="" fetchpriority="low"></div>
 </div>
 <div class="dust" aria-hidden="true"></div>
 <div class="intro">
 <div class="tag">Extrait de parfum</div>
-<div class="scent" aria-live="polite">
+<div class="scent" aria-live="off">
 <h1><span>Rouge</span> <em>Minéral</em></h1>
 <p>Алый мак, розовый перец и тёплый шлейф сандала.</p>
 </div>
@@ -51,6 +51,7 @@
 <button class="round prev" aria-label="Предыдущий аромат"><svg><use href="#arr"/></svg></button>
 <button class="round next" aria-label="Следующий аромат"><svg><use href="#arr"/></svg></button>
 <div class="index"><b>01</b><div class="track"><i></i></div>03</div>
+<button id="autoplay" aria-label="Приостановить смену ароматов"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
 </div>
 <a class="down" href="#collection" aria-label="К коллекции"><svg><use href="#arr"/></svg></a>
 <button id="sound" aria-label="Звук" aria-pressed="false"><span>Включить звук</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></button>
@@ -62,7 +63,7 @@
 <div class="products"></div>
 </section>
 <section class="story" id="maison">
-<figure><img src="still4.webp" loading="lazy" alt="Вечерний свет на лице девушки"></figure>
+<figure><img src="still4.webp?v=2" loading="lazy" alt="Вечерний свет на лице девушки"></figure>
 <div><svg class="flower"><use href="#star"/></svg><div class="tag">О доме Vespra</div>
 <h2>После <em>заката</em></h2>
 <p>Есть короткая минута, когда свет уже погас, а камень под ладонью ещё тёплый. С этого ощущения началась Vespra.</p>
@@ -73,9 +74,9 @@
 <div class="tag">Ателье гравировки</div>
 <h2>Ваша <em>подпись</em></h2>
 <p>Примерьте инициалы к флакону. Три буквы, которые останутся, когда закончится аромат.</p>
-<div class="montage"><figure><img src="still3.webp" alt="Бархатные лепестки красного мака" loading="lazy"></figure>
-<figure class="sample"><img src="still0.webp" alt="Флакон с примером гравировки" loading="lazy"><b>A.V</b></figure>
-<figure><img src="still5.webp" alt="Капля парфюмерного масла" loading="lazy"></figure></div>
+<div class="montage"><figure><img src="still3.webp?v=2" alt="Бархатные лепестки красного мака" loading="lazy"></figure>
+<figure class="sample"><div class="glass"><img src="still0.webp?v=2" alt="Флакон с гравировкой A.V" loading="lazy"><canvas aria-hidden="true"></canvas></div></figure>
+<figure><img src="still5.webp?v=2" alt="Капля парфюмерного масла" loading="lazy"></figure></div>
 <button class="cta ink" id="personal">Создать гравировку <svg><use href="#arr"/></svg></button>
 </section>
 </main>
