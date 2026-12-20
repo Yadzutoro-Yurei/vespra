@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VESPRA — Три аромата сумерек</title>
+<meta name="theme-color" content="#180708">
+<meta name="description" content="Виртуальный парфюмерный дом VESPRA. Три аромата, три звуковых пейзажа. Найдите свою композицию и примерьте гравировку.">
+<meta property="og:title" content="VESPRA · Парфюмерный дом">
+<meta property="og:description" content="Алый мак, ночное море или тёплая амбра? Откройте коллекцию со звуком. Интерактивный концепт Yadzutoro.">
+<meta property="og:image" content="https://yadzutoro-yurei.github.io/vespra/cover.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="v.svg">
+<link rel="preload" as="image" href="scene0.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff" href="c0.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff" href="c1.woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shop.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="arr" viewBox="0 0 34 18"><path d="M1 9H32M24 1l8 8-8 8"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4.6 7.5h14.8l1.2 14h-17.2zM8 9V6a4 4 0 018 0v3"/></symbol>
+<symbol id="star" viewBox="0 0 40 40"><g id="petals"><ellipse cx="20" cy="20" rx="5.6" ry="19"/><ellipse cx="20" cy="20" rx="5.6" ry="19" transform="rotate(30 20 20)"/><ellipse cx="20" cy="20" rx="5.6" ry="19" transform="rotate(60 20 20)"/></g><use href="#petals" transform="rotate(90 20 20)"/></symbol>
+</defs></svg>
+<header>
+<nav><a href="#collection">Коллекция</a><a href="#maison">О доме</a></nav>
+<button id="menu" aria-label="Меню"><span></span><span></span></button>
+<a class="logo" href="#home" aria-label="Vespra, главная">VESPRA</a>
+<div class="right"><button class="finder" data-quiz><svg><use href="#star"/></svg>Подбор аромата</button><button class="bag" data-cart aria-label="Корзина"><svg><use href="#bag"/></svg><span id="qty">0</span></button></div>
+</header>
+<main>
+<section id="home" aria-label="Витрина ароматов">
+<div class="scene" aria-hidden="true">
+<div class="frame on"><img src="scene0.webp" alt="" fetchpriority="high"></div>
+<div class="frame"><img src="scene1.webp" alt="" fetchpriority="low"></div>
+<div class="frame"><img src="scene2.webp" alt="" fetchpriority="low"></div>
+</div>
+<div class="dust" aria-hidden="true"></div>
+<div class="intro">
+<div class="tag">Extrait de parfum</div>
+<div class="scent" aria-live="polite">
+<h1><span>Rouge</span> <em>Minéral</em></h1>
+<p>Алый мак, розовый перец и тёплый шлейф сандала.</p>
+</div>
+<button class="cta" id="discover">Открыть аромат <svg><use href="#arr"/></svg></button>
+</div>
+<div class="rail">
+<div class="controls">
+<button class="round prev" aria-label="Предыдущий аромат"><svg><use href="#arr"/></svg></button>
+<button class="round next" aria-label="Следующий аромат"><svg><use href="#arr"/></svg></button>
+<div class="index"><b>01</b><div class="track"><i></i></div>03</div>
+</div>
+<a class="down" href="#collection" aria-label="К коллекции"><svg><use href="#arr"/></svg></a>
+<button id="sound" aria-label="Звук" aria-pressed="false"><span>Включить звук</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></button>
+</div>
+</section>
+<section id="collection" class="wrap">
+<div class="title"><div><div class="tag">Коллекция № 01</div><h2>Три грани <em>вечера</em></h2></div>
+<button class="under" data-quiz>Подобрать аромат <svg><use href="#arr"/></svg></button></div>
+<div class="products"></div>
+</section>
+<section class="story" id="maison">
+<figure><img src="still4.webp" loading="lazy" alt="Вечерний свет на лице девушки"></figure>
+<div><svg class="flower"><use href="#star"/></svg><div class="tag">О доме Vespra</div>
+<h2>После <em>заката</em></h2>
+<p>Есть короткая минута, когда свет уже погас, а камень под ладонью ещё тёплый. С этого ощущения началась Vespra.</p>
+<p>В первой коллекции мы собрали три воспоминания о вечере. Красный след от лепестка на запястье. Соль на коже после купания. Запах дерева у камина.</p>
+<button class="under" data-quiz>Какой вечер ваш? <svg><use href="#arr"/></svg></button></div>
+</section>
+<section class="atelier wrap">
+<div class="tag">Ателье гравировки</div>
+<h2>Ваша <em>подпись</em></h2>
+<p>Примерьте инициалы к флакону. Три буквы, которые останутся, когда закончится аромат.</p>
+<div class="montage"><figure><img src="still3.webp" alt="Бархатные лепестки красного мака" loading="lazy"></figure>
+<figure class="sample"><img src="still0.webp" alt="Флакон с примером гравировки" loading="lazy"><b>A.V</b></figure>
+<figure><img src="still5.webp" alt="Капля парфюмерного масла" loading="lazy"></figure></div>
+<button class="cta ink" id="personal">Создать гравировку <svg><use href="#arr"/></svg></button>
+</section>
+</main>
+<footer><div><a class="logo" href="#home">VESPRA</a><nav><a href="#collection">Коллекция</a><button data-quiz>Подбор аромата</button><a href="#home">Наверх ↑</a></nav></div>
+<div><span>Концепт магазина · Покупки демонстрационные</span><a href="https://t.me/Yadzutoro" target="_blank" rel="noopener">Сайт от Yadzutoro ↗</a></div></footer>
+<dialog aria-labelledby="modalName"><div class="sheet"><div class="head"><span class="tag" id="modalName"></span><button aria-label="Закрыть" id="close"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M4 20L20 4"/></svg></button></div><div id="body"></div></div></dialog>
+</body></html>
